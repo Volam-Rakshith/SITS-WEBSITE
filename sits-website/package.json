@@ -1,0 +1,20 @@
+{
+  "name": "sits-website",
+  "version": "1.0.0",
+  "description": "Siddhartha Institute of Technology & Sciences - Modern website with cutting-edge UI/UX",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve .",
+    "deploy": "vercel"
+  },
+  "keywords": [
+    "sits",
+    "engineering",
+    "college",
+    "hyderabad",
+    "education",
+    "btech"
+  ],
+  "author": "SITS",
+  "license": "MIT"
+}
